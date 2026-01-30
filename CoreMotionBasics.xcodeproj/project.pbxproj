@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		CDA565A12F27FB9D00E81157 /* CoreMotion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoreMotion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDA565A12F27FB9D00E81157 /* CoreMotionBasics.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoreMotionBasics.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		CDA565A32F27FB9D00E81157 /* CoreMotion */ = {
+		CDA565A32F27FB9D00E81157 /* CoreMotionBasics */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CoreMotion;
+			path = CoreMotionBasics;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		CDA565982F27FB9D00E81157 = {
 			isa = PBXGroup;
 			children = (
-				CDA565A32F27FB9D00E81157 /* CoreMotion */,
+				CDA565A32F27FB9D00E81157 /* CoreMotionBasics */,
 				CDA565A22F27FB9D00E81157 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		CDA565A22F27FB9D00E81157 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				CDA565A12F27FB9D00E81157 /* CoreMotion.app */,
+				CDA565A12F27FB9D00E81157 /* CoreMotionBasics.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		CDA565A02F27FB9D00E81157 /* CoreMotion */ = {
+		CDA565A02F27FB9D00E81157 /* CoreMotionBasics */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CDA565AC2F27FB9E00E81157 /* Build configuration list for PBXNativeTarget "CoreMotion" */;
+			buildConfigurationList = CDA565AC2F27FB9E00E81157 /* Build configuration list for PBXNativeTarget "CoreMotionBasics" */;
 			buildPhases = (
 				CDA5659D2F27FB9D00E81157 /* Sources */,
 				CDA5659E2F27FB9D00E81157 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				CDA565A32F27FB9D00E81157 /* CoreMotion */,
+				CDA565A32F27FB9D00E81157 /* CoreMotionBasics */,
 			);
-			name = CoreMotion;
+			name = CoreMotionBasics;
 			packageProductDependencies = (
 			);
 			productName = CoreMotion;
-			productReference = CDA565A12F27FB9D00E81157 /* CoreMotion.app */;
+			productReference = CDA565A12F27FB9D00E81157 /* CoreMotionBasics.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = CDA5659C2F27FB9D00E81157 /* Build configuration list for PBXProject "CoreMotion" */;
+			buildConfigurationList = CDA5659C2F27FB9D00E81157 /* Build configuration list for PBXProject "CoreMotionBasics" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				CDA565A02F27FB9D00E81157 /* CoreMotion */,
+				CDA565A02F27FB9D00E81157 /* CoreMotionBasics */,
 			);
 		};
 /* End PBXProject section */
@@ -305,7 +305,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		CDA5659C2F27FB9D00E81157 /* Build configuration list for PBXProject "CoreMotion" */ = {
+		CDA5659C2F27FB9D00E81157 /* Build configuration list for PBXProject "CoreMotionBasics" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CDA565AA2F27FB9E00E81157 /* Debug */,
@@ -314,7 +314,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CDA565AC2F27FB9E00E81157 /* Build configuration list for PBXNativeTarget "CoreMotion" */ = {
+		CDA565AC2F27FB9E00E81157 /* Build configuration list for PBXNativeTarget "CoreMotionBasics" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CDA565AD2F27FB9E00E81157 /* Debug */,
